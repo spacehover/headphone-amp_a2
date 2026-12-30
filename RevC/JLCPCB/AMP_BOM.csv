@@ -1,0 +1,14 @@
+Comment,Designator,Footprint,LCSC Part #
+100u 50V,C4,CP_Radial_D10.0mm_P5.00mm,C1579933
+47u 50V,C5,CP_Radial_D8.0mm_P3.50mm,C473223
+10u 63V,C7,CP_Radial_D6.3mm_P2.50mm,C1580203
+470u 63V,C8,CP_Radial_D16.0mm_P7.50mm,C5115498
+BZX55C10 10V,D1,D_DO-35_SOD27_P7.62mm_Horizontal,C2519
+Header 1x02 2.54 vertical,"J1,J2,J3",PinHeader_1x02_P2.54mm_Vertical,C53055672
+Header 1x03 2.54 vertical,P1,PinHeader_1x03_P2.54mm_Vertical,C2932698
+47k 1% 0.25W,R1,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,C2441553
+100k 1% 0.25W,R3,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,C2903230
+6.34k 0.1% >=0.25W,R4,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,C1420706
+10k 1% 0.25W,R8,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,C2903232
+10k 0.1% >=0.25W,R11,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,C1781967
+OPA551PA,U1,DIP-8_W7.62mm,C1346103

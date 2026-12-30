@@ -1,0 +1,116 @@
+﻿구분,위치 / 품목,설계 사양,수량,단위,상태,제조사,MPN,DigiKey Part Number,참고 단가 KRW,참고 소계 KRW,검토 사항,DigiKey URL,PCB footprint
+AMP,C1,2.2u film >=63V,2,개,A,Nichicon,QXK2E225KTP7FT,QXK2E225KTP7FT-ND,3846,7692,2.2µF 250V PET 25.5×8.1 P22.5,https://www.digikey.kr/en/products/detail/nichicon/QXK2E225KTP7FT/7701080,C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4
+AMP,C2,100p C0G,2,개,B,KEMET,C322C101F1G5TA,399-9787-ND,3198,6396,100pF C0G 100V 5.08×3.18 P5.08; PCB 폭2.5 P5.0 간섭·성형 확인,https://www.digikey.kr/en/products/detail/kemet/C322C101F1G5TA/3725991,C_Disc_D5.0mm_W2.5mm_P5.00mm
+AMP,C3,4700u 50V 105C low ESR,2,개,B,Nichicon,LGY1H472MELA35,493-8656-ND,7525,15050,Ø25 P10 스냅인 105°C 2.1A@120Hz; 저주파 리플·ESR·높이 확인,https://www.digikey.kr/en/products/detail/nichicon/LGY1H472MELA35/2540830,CP_Radial_D25.0mm_P10.00mm_SnapIn
+AMP,C4,100u 50V,2,개,A,Vishay,MAL214651101E3,4498PHBK-ND,2622,5244,Ø10 P5 100µF 50V,https://www.digikey.kr/en/products/detail/vishay-beyschlag-draloric-bc-components/MAL214651101E3/2410363,CP_Radial_D10.0mm_P5.00mm
+AMP,C5,47u 50V,2,개,B,Panasonic,EEU-FR1H470,P124235-ND,677,1354,Ø6.3 P2.5 → PCB P3.5; 양쪽 0.5mm 리드 성형 필요,https://www.digikey.kr/en/products/detail/panasonic-industry/EEU-FR1H470/9921029,CP_Radial_D8.0mm_P3.50mm
+AMP,C6,100n X7R 100V,2,개,B,KEMET,C322C104K1R5TA,399-4328-ND,2261,4522,100nF X7R 100V 5.08×3.18 P5.08; PCB 폭2.5 P5.0 간섭·성형 확인,https://www.digikey.kr/en/products/detail/kemet/C322C104K1R5TA/818104,C_Disc_D5.0mm_W2.5mm_P5.00mm
+AMP,C7,10u 63V,2,개,B,KEMET,A759EA106M1JAAE060,399-A759EA106M1JAAE060-ND,763,1526,Ø6.3 P2.5 10µF 63V 폴리머; ESR 차이 및 전원 안정성 검토,https://www.digikey.kr/en/products/detail/kemet/A759EA106M1JAAE060/13677531,CP_Radial_D6.3mm_P2.50mm
+AMP,C8,470u 63V,2,개,A,Vishay,MAL213658471E3,MAL213658471E3-ND,6237,12474,Ø16 P7.5 470µF 63V 105°C,https://www.digikey.kr/en/products/detail/vishay-beyschlag-draloric-bc-components/MAL213658471E3/5634466,CP_Radial_D16.0mm_P7.50mm
+AMP,D1,BZX55C10 10V,2,개,A,Vishay,BZX55C10-TAP,BZX55C10-TAPGICT-ND,676,1352,10V DO-35 컷테이프; 띠는 게이트,https://www.digikey.kr/ko/products/detail/vishay-general-semiconductor-diodes-division/BZX55C10-TAP/4826069,D_DO-35_SOD27_P7.62mm_Horizontal
+AMP,"J1,J2,J3",Header 1x02 2.54 vertical,6,개,A,Sullins,PREC002SAAN-RC,35-PREC002SAAN-RC-ND,139,834,2.54mm 1×2 수직 수핀,https://www.digikey.kr/en/products/detail/sullins-connector-solutions/PREC002SAAN-RC/2774852,PinHeader_1x02_P2.54mm_Vertical
+AMP,P1,Header 1x03 2.54 vertical,2,개,A,Sullins,PREC003SAAN-RC,35-PREC003SAAN-RC-ND,541,1082,2.54mm 1×3 수직 수핀; 볼륨·보호모듈 별도,https://www.digikey.kr/en/products/detail/sullins-connector-solutions/PREC003SAAN-RC/2774851,PinHeader_1x03_P2.54mm_Vertical
+AMP,Q1,IRFP240PBF,2,개,B,Vishay,IRFP240PBF,IRFP240PBF-ND,9741,19482,TO-247AC G-D-S P5.46 vs 5.45 홀1.90; 연속 DC SOA·절연·방열 보류,https://www.digikey.kr/ko/products/detail/vishay-siliconix/IRFP240PBF/811552,TO-247-3_Vertical_D1.90
+AMP,R1,47k 1% 0.25W,2,개,A,YAGEO,MFR-25FBF52-47K,MFR-25FBF52-47K-ND,153,306,6.3×2.4 1% 0.25W,https://www.digikey.kr/en/products/detail/yageo/MFR-25FBF52-47K/9138173,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,R2,220R >=0.5W,2,개,A,Vishay,CCF55220RFKE36,56-CCF55220RFKE36CT-ND,279,558,6.22×2.29 220Ω 1% 0.5W,https://www.digikey.kr/en/products/detail/vishay-beyschlag-draloric-bc-components/CCF55220RFKE36/21708551,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,R3,100k 1% 0.25W,2,개,A,YAGEO,MFR-25FBF52-100K,100KXBK-ND,141,282,6.3×2.4 1% 0.25W,https://www.digikey.kr/en/products/detail/yageo/MFR-25FBF52-100K/13473,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,R4,6.34k 0.1% >=0.25W,2,개,X,,,,,,기존 후보 제외: 6.3×2.4 6.34kΩ 1%는 요구 0.1% 미달; 구매 제외,,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,R5,2k 0.1% >=0.25W,2,개,A,TE Connectivity,YR1B2K0CC,1712-YR1B2K0CCCT-ND,1455,2910,6.3×2.3 2kΩ 0.1% 0.25W,https://www.digikey.kr/en/products/detail/te-connectivity-passive-product/YR1B2K0CC/18069429,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,R6,0.47R 2W non-inductive,2,개,A,YAGEO,NKN200JT-73-0R47,0.47CECT-ND,994,1988,15.5×5.3 비유도 0.47Ω 2W 5%,https://www.digikey.kr/en/products/detail/yageo/NKN200JT-73-0R47/2208275,R_Axial_Power_L20.0mm_W6.4mm_P25.40mm
+AMP,R7,2.94R 1% 3W low-inductance,2,개,X,,,,,,기존 후보 제외: 14.22×4.75 3Ω 1% 3W 일반 권선; 2.94Ω 아님·저유도 미확인,,R_Axial_Power_L20.0mm_W6.4mm_P25.40mm
+AMP,R8,10k 1% 0.25W,2,개,A,KOA Speer,MF1/4CC1002F,2019-MF1/4CC1002F-ND,340,680,6.3×2.3 1% 0.25W,https://www.digikey.kr/en/products/detail/koa-speer-electronics-inc/MF1-4CC1002F/21679982,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,R10,11k 0.1% 0.25W,2,개,A,TE Connectivity,YR1B11KCC,1712-YR1B11KCCCT-ND,1469,2938,6.3×2.3 11kΩ 0.1% 0.25W,https://www.digikey.kr/en/products/detail/te-connectivity-passive-product/YR1B11KCC/2390691,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,R11,10k 0.1% >=0.25W,2,개,A,TE Connectivity,YR1B10KCC,A105970CT-ND,1310,2620,6.3×2.3 10kΩ 0.1% 0.25W,https://www.digikey.kr/en/products/detail/te-connectivity-passive-product/YR1B10KCC/2389737,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,U1,OPA551PA,2,개,A,TI,OPA551PA,OPA551PA-ND,11177,22354,DIP-8 P7.62,https://www.digikey.kr/ko/products/detail/texas-instruments/OPA551PA/295612,DIP-8_W7.62mm
+AMP,U2,LM317T,2,개,B,STMicroelectronics,LM317T,497-1575-5-ND,1592,3184,TO-220 TI 대신 ST 후보; ADJ OUT IN·강하전압·열보호·동작영역 확인,https://www.digikey.kr/ko/products/detail/stmicroelectronics/LM317T/591677,TO-220-3_Vertical
+EXT,DC adapter,저리플 절연 정전압 36V ±1% 2A 전류 제한 및 단락 보호; 두 채널 동시 기동·단락 보호 확인,1,개,B,Cincon,TRH70A360-01E03 VI,2034-TRH70A360-01E03VI-ND,65739,65739,36V 2A 5.5/2.1; ±1%·저리플·과전류·3160µF 기동 미확인. AC 코드 별도,https://www.digikey.kr/en/products/detail/cincon-electronics-co-ltd/TRH70A360-01E03-VI/12168133,
+EXT,DC jack,어댑터 플러그 치수와 극성 및 DC 정격 확인,1,개,X,,,,,,어댑터 확정 후 선정,https://www.digikey.kr/ko/products/result?keywords=5.5mm%202.1mm%20panel%2048V%20DC%20jack,
+EXT,Fuse insert,5x20 지연형 1.5A DC 48V 이상 차단용량 확인,1,개,X,,,,,,AC 전용 제외. DC 차단 정격 확인,https://www.digikey.kr/ko/products/result?keywords=5x20%201.5A%20time%20delay%20DC%2048V%20fuse,
+EXT,Volume,10k A형 스테레오 2련,1,개,B,Alps Alpine,RK09712200HA,4809-RK09712200HA-ND,6680,6680,2련 로그 10k 축·고정·배선 확인,https://www.digikey.kr/en/products/detail/alps-alpine/RK09712200HA/21721576,
+방열,Heatsink,"160×75×40 mm, 수직 핀, 좌우 각 1",2,개,B,Fischer Elektronik,SK 85 75 SA,5496-SK8575SA-ND,22853,45706,Marketplace 별도 배송. M3 탭 가공 및 실물 방열 시험 필요,https://www.digikey.kr/en/products/detail/fischer-elektronik/SK-85-75-SA/25835197,
+EXT,TO-247 insulation,절연 패드 부싱 고정구,2,개,B,Bergquist,SPK10-0.006-00-90,BER119-ND,1003,2006,절연 패드만; 부싱과 나사 별도,https://www.digikey.kr/en/products/detail/bergquist/SPK10-0-006-00-90/201941,
+EXT,TO-220 insulation,절연 패드 부싱 고정구,2,개,B,Keystone,4724,36-4724-ND,10145,20290,TO-220 키트 절연·열저항 및 나사 확인,https://www.digikey.kr/en/products/detail/keystone-electronics/4724/109792,
+EXT,Line input R,스테레오 입력 단자 세트,1,개,B,Amphenol,ACJD-RED,889-1807-ND,9968,9968,우측 RCA 패널,https://www.digikey.kr/en/products/detail/amphenol-audio/ACJD-RED/7105412,
+EXT,Line input L,스테레오 입력 단자 세트,1,개,B,Amphenol,ACJD-WHT,889-1808-ND,9968,9968,좌측 RCA 패널,https://www.digikey.kr/ko/products/detail/amphenol-audio/ACJD-WHT/7105413,
+EXT,Headphone jack,절연형 스테레오 잭 슬리브는 DC 잭 음극 분기점으로 독립 귀환,1,개,B,Switchcraft,MN114BX,SC1566-ND,16363,16363,6.35mm TRS 패널 절연 및 슬리브 확인,https://www.digikey.kr/en/products/detail/switchcraft-inc/MN114BX/1289523,
+EXT,Panel fuse holder,후면 3mm 패널용 5×20 절연형 DC 48V 이상 정격 및 터미널 절연,1,개,X,,,,,,3mm 패널 및 홀더 외경·DC 정격 실측,https://www.digikey.kr/ko/products/result?keywords=panel%20fuse%20holder%205x20%20DC,
+RC,RS,0.22Ω 2W 이상 저유도·펄스 검토 직렬,1,개,B,Vishay Dale,MRA-05R2200FE12,MRA05-.22-ND,10947,10947,4W 비유도 14.27×4.24; 시동 펄스 내량 검토 전 발주 보류,https://www.digikey.kr/en/products/detail/vishay-dale/MRA-05R2200FE12/953762,
+RC,CF1,2200µF 63V Ø22 스냅인 극성 주의,1,개,B,Nichicon,LGU1J222MELZ,493-7170-ND,6885,6885,Ø22×37 이하 P10 실물·ESR·극성 확인,https://www.digikey.kr/ko/products/detail/nichicon/LGU1J222MELZ/2540650,
+RC,CF2,100nF 100V 필름 병렬,1,개,B,WIMA,MKS2D031001A00JSSD,1928-MKS2D031001A00JSSD-ND,922,922,7.2×2.5 P5 리드 위로,https://www.digikey.kr/en/products/detail/wima/MKS2D031001A00JSSD/19251040,
+RC,RB,4.7kΩ 1W 방전저항 병렬,1,개,B,Vishay,MBE04140C4701FC100,BC4534CT-ND,1023,1023,11.9×4.2 금속피막 1W,https://www.digikey.kr/en/products/detail/vishay-beyschlag-draloric-bc-components/MBE04140C4701FC100/7350440,
+제작,PCB L/R,"A2_channel 120×84 mm, 2층 1.6 mm, 동일 보드",2,장,제작,,,,,,JLCPCB 등 별도 제작. 조립 발주 시 중복 구매 주의,,
+출력,01_left.stl,Case 05P · 기본 출력물,1,개,출력,,,,,,,,
+출력,02_right.stl,Case 05P · 기본 출력물,1,개,출력,,,,,,,,
+출력,03_lid_print_2.stl,Case 05P · 기본 출력물,2,개,출력,,,,,,,,
+출력,04_volume.stl,Case 05P · 기본 출력물,1,개,출력,,,,,,,,
+출력,05_headphone.stl,Case 05P · 기본 출력물,1,개,출력,,,,,,,,
+출력,06_foot_print_8.stl,Case 05P · 기본 출력물,8,개,출력,,,,,,,,
+출력,07_rear_dc_pilot.stl,Case 05P · 기본 출력물,1,개,출력,,,,,,,,
+출력,07_rear_rca_pilot.stl,Case 05P · 기본 출력물,1,개,출력,,,,,,,,
+출력,08_RC_carrier.stl,Case 05P · 기본 출력물,1,개,출력,,,,,,,,
+전원,AC cord,"어댑터에 맞는 국내용 AC 코드, 동봉 시 제외",1,개,X,,,,,,,,
+패널,Knob,"Ø36 mm 예시, 볼륨 축 형상과 체결 확인",1,개,X,,,,,,,,
+패널,Fixings,"볼륨·잭·퓨즈 홀더 패널 너트 및 절연 와셔, 동봉분 제외",1,세트,X,,,,,,,,
+배선,J1/J2/J3,"2.54 mm 2핀 암 하우징, 좌우 각 3",6,개,X,,,,,,,,
+배선,P1,"볼륨용 2.54 mm 3핀 암 하우징, 좌우 각 1",2,개,X,,,,,,,,
+배선,Contacts,"암 압착 단자, 전선·전류·헤더 적합성 확인, 완성 하네스면 제외",24,개,X,,,,,,,,
+배선,DC,"좌우 전원 꼬임쌍 2조 및 DC 잭·퓨즈·필터 배선, 실측 절단",1,세트,X,,,,,,,,
+배선,Signal,"RCA·볼륨 차폐선, 릴레이·잭·감시선 및 슬리브 독립 귀환선",1,세트,X,,,,,,,,
+배선,Insulation,열수축 튜브·절연 슬리브·단자 커버·배선 타이,1,세트,X,,,,,,,,
+배선,Positive splice,RS 후단 +BUS 절연 접속점 (보호 J1-1 포함 7선),1,개,X,,,,,,,,
+배선,Star splice,CF1 음극 스타점 (보호 J1-2 포함 8선),1,개,X,,,,,,,,
+방열,Sink screws,"M3×0.5, 브래킷 6 + 스페이서 3 + 와셔 + 물림 4~5 mm",8,개,X,,,,,,,,
+방열,Spacer,3 mm 내열 M3 스페이서,8,개,X,,,,,,,,
+방열,Sink washer,M3 와셔,8,개,X,,,,,,,,
+방열,Q1,"TO-247 절연 부싱·고정 나사 및 와셔, 패드는 별도 행",2,조,X,,,,,,,,
+방열,U2,TO-220 키트에 없는 절연 부싱·고정구만 보충,2,조,X,,,,,,,,
+방열,Support,"좌우 금속 받침 및 접촉 보호 가드, 실물에 맞춤",2,조,X,,,,,,,,
+체결,Seam,M3×35 + 얇은 와셔·너트,4,조,X,,,,,,,,
+체결,H1–H4,PCB M3×8 + 절연 와셔,8,조,X,,,,,,,,
+체결,Panels,전후면 M3×10 낮은 둥근머리,16,개,X,,,,,,,,
+체결,Lid,덮개 M3×10 낮은 둥근머리,10,개,X,,,,,,,,
+체결,RC mount,M3×14 + 와셔·너트,4,조,X,,,,,,,,
+체결,RC lug,M3×8 및 절연 납땜 러그,4,조,X,,,,,,,,
+체결,CF1,폭 2.5 mm 내열 케이블 타이,2,개,X,,,,,,,,
+소모품,Assembly,절연 완충재·비부식성 전자용 고정제·발 접착재·납땜재,1,세트,X,,,,,,,,
+P1B 보호,J1,BUS,1,개,X,,,,,,,,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+P1B 보호,J2 J3,IN / OUT,2,개,X,,,,,,,,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+P1B 보호,K1,G5V-2 DC12,1,개,X,,,,,,"Omron standard G5V-2 12V 288 ohm, not latching. Verify NC/NO and DC interruption",,Relay_THT:Relay_DPDT_Omron_G5V-2
+P1B 보호,U1,R-78HB12-0.5,1,개,X,,,,,,"RECOM SIP3 positive, 17-72V input. Check no-load regulation and ripple",,Converter_DCDC:Converter_DCDC_RECOM_R-78HB-0.5_THT
+P1B 보호,C1,1u 100V,1,개,X,,,,,,X7R >=25V unless specified; verify effective capacitance at bias,,Capacitor_SMD:C_1210_3225Metric
+P1B 보호,C2,10u 25V,1,개,X,,,,,,X7R >=25V unless specified; verify effective capacitance at bias,,Capacitor_SMD:C_1210_3225Metric
+P1B 보호,U2,LM339B,1,개,X,,,,,,TI LM339B SOIC14; verify offset and bias,,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+P1B 보호,U3,LM393B,1,개,X,,,,,,TI LM393B SOIC8; verify offset and bias,,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+P1B 보호,C3 C4,100n,2,개,X,,,,,,X7R >=25V unless specified; verify effective capacitance at bias,,Capacitor_SMD:C_0805_2012Metric
+P1B 보호,R1 R5,196k,2,개,X,,,,,,0.1% thin film,,Resistor_SMD:R_0805_2012Metric
+P1B 보호,R2 R4 R6 R8,100k,4,개,X,,,,,,0.1% thin film,,Resistor_SMD:R_0805_2012Metric
+P1B 보호,R3 R7,68k,2,개,X,,,,,,0.1% thin film,,Resistor_SMD:R_0805_2012Metric
+P1B 보호,C5 C7,4.7u 50V,2,개,X,,,,,,X7R >=25V unless specified; verify effective capacitance at bias,,Capacitor_SMD:C_1210_3225Metric
+P1B 보호,C6 C8,2.2u 50V,2,개,X,,,,,,X7R >=25V unless specified; verify effective capacitance at bias,,Capacitor_SMD:C_1210_3225Metric
+P1B 보호,R9,20k,1,개,X,,,,,,0.1% thin film,,Resistor_SMD:R_0805_2012Metric
+P1B 보호,R10,301R,1,개,X,,,,,,0.1% thin film,,Resistor_SMD:R_0805_2012Metric
+P1B 보호,R11 R13,10k,2,개,X,,,,,,0.1% thin film,,Resistor_SMD:R_0805_2012Metric
+P1B 보호,R12,71.5k,1,개,X,,,,,,0.1% thin film,,Resistor_SMD:R_0805_2012Metric
+P1B 보호,C9,10n,1,개,X,,,,,,X7R >=25V unless specified; verify effective capacitance at bias,,Capacitor_SMD:C_0805_2012Metric
+P1B 보호,R14,10k,1,개,X,,,,,,"1%, check working voltage and pulse",,Resistor_SMD:R_0805_2012Metric
+P1B 보호,Q1 Q3,2N7002,2,개,X,,,,,,,,Package_TO_SOT_SMD:SOT-23
+P1B 보호,R15,47k,1,개,X,,,,,,"1%, check working voltage and pulse",,Resistor_SMD:R_0805_2012Metric
+P1B 보호,Q2,2N7002,1,개,X,,,,,,"Confirm worst-case timer leakage, pin 1=G 2=S 3=D",,Package_TO_SOT_SMD:SOT-23
+P1B 보호,R16,100R,1,개,X,,,,,,"1%, check working voltage and pulse",,Resistor_SMD:R_0805_2012Metric
+P1B 보호,R17,2.7M,1,개,X,,,,,,"1%, check working voltage and pulse",,Resistor_SMD:R_0805_2012Metric
+P1B 보호,R18,3.9M,1,개,X,,,,,,"1%, check working voltage and pulse",,Resistor_SMD:R_0805_2012Metric
+P1B 보호,C10,10u film 5%,1,개,X,,,,,,"Low leakage polyester film >=25V, P27.5, max 29x13x25 mm; verify real body",,Capacitor_THT:C_Rect_L29.0mm_W13.0mm_P27.50mm_MKT
+P1B 보호,R19,15k,1,개,X,,,,,,"1%, check working voltage and pulse",,Resistor_SMD:R_0805_2012Metric
+P1B 보호,R20,220k,1,개,X,,,,,,"1%, check working voltage and pulse",,Resistor_SMD:R_0805_2012Metric
+P1B 보호,D1,B5819W,1,개,X,,,,,,Schottky SOD-123; check clamp voltage,,Diode_SMD:D_SOD-123
+P1B 보호,D2 D5,1N4148W,2,개,X,,,,,,,,Diode_SMD:D_SOD-123
+P1B 보호,D3,BZT52C12,1,개,X,,,,,,12V Zener SOD-123 check relay pulse energy,,Diode_SMD:D_SOD-123
+P1B 보호,R21,4.7k,1,개,X,,,,,,"1%, check working voltage and pulse",,Resistor_SMD:R_0805_2012Metric
+P1B 보호,D4,GREEN,1,개,X,,,,,,,,LED_SMD:LED_0805_2012Metric
+P1B 보호,R22,1M,1,개,X,,,,,,"1%, check working voltage and pulse",,Resistor_SMD:R_0805_2012Metric
+P1B 보호,R23 R24,390R 0.75W,2,개,X,,,,,,"1%, check working voltage and pulse",,Resistor_SMD:R_2010_5025Metric
+P1B 보호,"R25,R26",47R 5W,2,개,B,YAGEO,SQP500JB-47R,47W-5-ND,965,1930,"SQP500JB-47R candidate; verify >=0.7 J, repeated pulses, temperature and body clearance",https://www.digikey.kr/ko/products/detail/yageo/SQP500JB-47R/18671,Resistor_THT:R_Axial_Power_L25.0mm_W9.0mm_P30.48mm
+P1B 보호,PCB,A2_Protect P1B,1,개,제작,,,,,,Two layers,,52x82x1.6 mm
+P1B 보호,Mount,M3x6 + insulating washer,4,개,X,,,,,,Trial fit in 05P bosses,,
+P1B 보호,PWR,2 way 2.54 mm female harness,1,개,X,,,,,,Independent pair from +BUS and star,,
+P1B 보호,IO links,2 way 2.54 mm female housing with contacts,2,개,X,,,,,,1 from amp J2-1; 2 to jack TIP or RING. Not a straight cable.,,

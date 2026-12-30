@@ -1,0 +1,25 @@
+﻿Board,Designator,Spec,Qty/PCB,PCBs,Total,Manufacturer,MPN,LCSC Part #,Price tier qty,USD/unit,Partial quote,Check,URL,KiCad footprint
+AMP,C1,2.2u film >=63V,1,2,2,WIMA,MKS4D042205B00JD00,,,,N,26.5x6 P22.5 100V; 수급 확인,https://www.digikey.com/en/products/detail/wima/MKS4D042205B00JD00/19163336,C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4
+AMP,C2,100p C0G,1,2,2,KEMET,C322C101G1G5TA,C600229,1,0.8589,N,P5.08 vs PCB 5.00; 리드 성형 확인,https://www.lcsc.com/product-detail/C600229.html,C_Disc_D5.0mm_W2.5mm_P5.00mm
+AMP,C3,4700u 50V 105C low ESR,1,2,2,Chengx,GR478M050O25RR0VZ2FPD,C45663,,,N,D25 P10; 스냅인 단자와 ESR 및 오디오 대역 리플 250mA 이상 확인,https://www.lcsc.com/product-detail/C45663.html,CP_Radial_D25.0mm_P10.00mm_SnapIn
+AMP,C4,100u 50V,1,2,2,Vishay,MAL214651101E3,C1579933,1,1.2177,Y,D10 P5,https://www.lcsc.com/product-detail/C1579933.html,CP_Radial_D10.0mm_P5.00mm
+AMP,C5,47u 50V,1,2,2,Rubycon,50RX3047MT78X11.5,C473223,5,0.1414,Y,D8 P3.5,https://www.lcsc.com/product-detail/C473223.html,CP_Radial_D8.0mm_P3.50mm
+AMP,C6,100n X7R 100V,1,2,2,Vishay,K104K20X7RH53H5,C1620208,5,0.3501,N,P5; 몸체 폭과 간섭 확인,https://www.lcsc.com/product-detail/C1620208.html,C_Disc_D5.0mm_W2.5mm_P5.00mm
+AMP,C7,10u 63V,1,2,2,Nichicon,UFG1J100MEM,C1580203,1,0.1617,Y,D6.3 P2.5,https://www.lcsc.com/product-detail/C1580203.html,CP_Radial_D6.3mm_P2.50mm
+AMP,C8,470u 63V,1,2,2,Rubycon,63YXH470MEFCGC16X20,C5115498,,,Y,D16 P7.5,https://www.lcsc.com/product-detail/C5115498.html,CP_Radial_D16.0mm_P7.50mm
+AMP,D1,BZX55C10 10V,1,2,2,ST(Semtech),BZX55C10,C2519,,,Y,DO-35 띠는 게이트 쪽,https://www.lcsc.com/product-detail/C2519.html,D_DO-35_SOD27_P7.62mm_Horizontal
+AMP,"J1,J2,J3",Header 1x02 2.54 vertical,3,2,6,LXWCONN,254PZ-1x2P-V,C53055672,,,Y,수직 수핀; 하네스 결합 확인,https://www.lcsc.com/product-detail/C53055672.html,PinHeader_1x02_P2.54mm_Vertical
+AMP,P1,Header 1x03 2.54 vertical,1,2,2,Kinghelm,KH-2.54PH180-1X3P-L11.5,C2932698,20,0.0221,Y,볼륨 연결용 수핀만,https://www.lcsc.com/product-detail/C2932698.html,PinHeader_1x03_P2.54mm_Vertical
+AMP,Q1,IRFP240PBF,1,2,2,Vishay,IRFP240PBF,,,,N,지정품 G-D-S 및 방열판 확인,https://www.digikey.kr/ko/products/detail/vishay-siliconix/IRFP240PBF/811552,TO-247-3_Vertical_D1.90
+AMP,R1,47k 1% 0.25W,1,2,2,Stackpole,RNF14FTD47K0,C2441553,1,0.0071,Y,6.4x2.4,https://www.lcsc.com/product-detail/C2441553.html,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,R2,220R >=0.5W,1,2,2,Vishay Dale,CMF55220R00BHEK,,,,N,6.1x2.29; 온도별 정격 확인,https://www.digikey.com/en/products/detail/vishay-dale/CMF55220R00BHEK/3616051,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,R3,100k 1% 0.25W,1,2,2,VO,MF1/4W-100K±1%-ST52,C2903230,100,0.0046,Y,6.2x2.7,https://www.lcsc.com/product-detail/C2903230.html,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,R4,6.34k 0.1% >=0.25W,1,2,2,Vishay,CMF556K3400BEBF,C1420706,,,Y,6.1x2.3,https://www.lcsc.com/product-detail/C1420706.html,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,R5,2k 0.1% >=0.25W,1,2,2,Vishay,ERC552K0000BHEK600,C3470889,,,N,품절 표시; 7.1x2.5 리드 굽힘 확인,https://www.lcsc.com/product-detail/C3470889.html,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,R6,0.47R 2W non-inductive,1,2,2,Yageo,NKN200JT-73-0R47,,1,0.69,N,15.5x5.3 비유도 5% 후보,https://www.digikey.com/en/products/detail/yageo/NKN200JT-73-0R47/2208275,R_Axial_Power_L20.0mm_W6.4mm_P25.40mm
+AMP,R7,2.94R 1% 3W low-inductance,1,2,2,,,,,,N,미확정 20x6.4 P25.4; 2.94k 아님,https://www.digikey.com/en/products/result?keywords=2.94%20ohm%203W%20axial,R_Axial_Power_L20.0mm_W6.4mm_P25.40mm
+AMP,R8,10k 1% 0.25W,1,2,2,VO,MF1/4W-10K±1%-ST52,C2903232,100,0.0094,Y,6.2x2.7,https://www.lcsc.com/product-detail/C2903232.html,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,R10,11k 0.1% 0.25W,1,2,2,TE Connectivity,H811KBYA,,500,0.95962,N,7.2x2.5; 리드 굽힘 및 소량 판매 확인,https://www.digikey.com/en/products/detail/te-connectivity-passive-product/H811KBYA/2369389,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,R11,10k 0.1% >=0.25W,1,2,2,Vishay,CMF5510K000BHRE,C1781967,,,Y,6.1x2.3,https://www.lcsc.com/product-detail/C1781967.html,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+AMP,U1,OPA551PA,1,2,2,TI,OPA551PA,C1346103,1,7.3231,Y,DIP-8 1번 핀 확인,https://www.lcsc.com/product-detail/C1346103.html,DIP-8_W7.62mm
+AMP,U2,LM317T,1,2,2,TI,LM317T/NOPB,,1,2.31,N,TO-220 방열판 맞춰 수작업,https://www.digikey.com/en/products/detail/texas-instruments/LM317T-NOPB/LM317TNS-NOPB-ND/6178,TO-220-3_Vertical

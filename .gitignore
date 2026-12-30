@@ -1,0 +1,7 @@
+.DS_Store
+/.a2-cad/
+__pycache__/
+*.pyc
+*.kicad_prl
+*.lck
+*.[zZ][iI][pP]

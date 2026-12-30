@@ -1,0 +1,5 @@
+﻿구분,위치,설계 사양,필요량,등급,제조사,MPN,DigiKey Part Number,표시 재고,단가 KRW,참고 금액 KRW,검토 사항 (mm),PCB footprint,홀 피치 mm,드릴 mm,DigiKey Korea URL
+EXT,RS,0.22Ω 2W 이상 저유도·펄스 검토 직렬,1,B,Vishay Dale,MRA-05R2200FE12,MRA05-.22-ND,230,10947,10947,4W 비유도 14.27×4.24; 시동 펄스 내량 검토 전 발주 보류,,,,https://www.digikey.kr/en/products/detail/vishay-dale/MRA-05R2200FE12/953762
+EXT,CF1,2200µF 63V Ø22 스냅인 극성 주의,1,B,Nichicon,LGU1J222MELZ,493-7170-ND,349,6885,6885,Ø22×37 이하 P10 실물·ESR·극성 확인,,,,https://www.digikey.kr/ko/products/detail/nichicon/LGU1J222MELZ/2540650
+EXT,CF2,100nF 100V 필름 병렬,1,B,WIMA,MKS2D031001A00JSSD,1928-MKS2D031001A00JSSD-ND,17012,922,922,7.2×2.5 P5 리드 위로,,,,https://www.digikey.kr/en/products/detail/wima/MKS2D031001A00JSSD/19251040
+EXT,RB,4.7kΩ 1W 방전저항 병렬,1,B,Vishay,MBE04140C4701FC100,BC4534CT-ND,991,1023,1023,11.9×4.2 금속피막 1W,,,,https://www.digikey.kr/en/products/detail/vishay-beyschlag-draloric-bc-components/MBE04140C4701FC100/7350440

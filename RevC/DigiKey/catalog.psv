@@ -1,0 +1,47 @@
+n|Nichicon|QXK2E225KTP7FT|QXK2E225KTP7FT-ND|175|3846|A|2.2µF 250V PET 25.5×8.1 P22.5|https://www.digikey.kr/en/products/detail/nichicon/QXK2E225KTP7FT/7701080
+C2|KEMET|C322C101F1G5TA|399-9787-ND|626|3198|B|100pF C0G 100V 5.08×3.18 P5.08; PCB 폭2.5 P5.0 간섭·성형 확인|https://www.digikey.kr/en/products/detail/kemet/C322C101F1G5TA/3725991
+l|Nichicon|LGY1H472MELA35|493-8656-ND|2823|7525|B|Ø25 P10 스냅인 105°C 2.1A@120Hz; 저주파 리플·ESR·높이 확인|https://www.digikey.kr/en/products/detail/nichicon/LGY1H472MELA35/2540830
+C4|Vishay|MAL214651101E3|4498PHBK-ND|1851|2622|A|Ø10 P5 100µF 50V|https://www.digikey.kr/en/products/detail/vishay-beyschlag-draloric-bc-components/MAL214651101E3/2410363
+hg3|Panasonic|EEU-FR1H470|P124235-ND|29822|677|B|Ø6.3 P2.5 → PCB P3.5; 양쪽 0.5mm 리드 성형 필요|https://www.digikey.kr/en/products/detail/panasonic-industry/EEU-FR1H470/9921029
+g3|KEMET|C322C104K1R5TA|399-4328-ND|8933|2261|B|100nF X7R 100V 5.08×3.18 P5.08; PCB 폭2.5 P5.0 간섭·성형 확인|https://www.digikey.kr/en/products/detail/kemet/C322C104K1R5TA/818104
+rr|KEMET|A759EA106M1JAAE060|399-A759EA106M1JAAE060-ND|11775|763|B|Ø6.3 P2.5 10µF 63V 폴리머; ESR 차이 및 전원 안정성 검토|https://www.digikey.kr/en/products/detail/kemet/A759EA106M1JAAE060/13677531
+k|Vishay|MAL213658471E3|MAL213658471E3-ND|1309|6237|A|Ø16 P7.5 470µF 63V 105°C|https://www.digikey.kr/en/products/detail/vishay-beyschlag-draloric-bc-components/MAL213658471E3/5634466
+sD|Vishay|BZX55C10-TAP|BZX55C10-TAPGICT-ND|21379|676|A|10V DO-35 컷테이프; 띠는 게이트|https://www.digikey.kr/ko/products/detail/vishay-general-semiconductor-diodes-division/BZX55C10-TAP/4826069
+eH|Sullins|PREC002SAAN-RC|35-PREC002SAAN-RC-ND|51784|139|A|2.54mm 1×2 수직 수핀|https://www.digikey.kr/en/products/detail/sullins-connector-solutions/PREC002SAAN-RC/2774852
+i|Sullins|PREC003SAAN-RC|35-PREC003SAAN-RC-ND|4859|541|A|2.54mm 1×3 수직 수핀; 볼륨·보호모듈 별도|https://www.digikey.kr/en/products/detail/sullins-connector-solutions/PREC003SAAN-RC/2774851
+sQ|Vishay|IRFP240PBF|IRFP240PBF-ND|5001|9741|B|TO-247AC G-D-S P5.46 vs 5.45 홀1.90; 연속 DC SOA·절연·방열 보류|https://www.digikey.kr/ko/products/detail/vishay-siliconix/IRFP240PBF/811552
+eR1|YAGEO|MFR-25FBF52-47K|MFR-25FBF52-47K-ND|4354|153|A|6.3×2.4 1% 0.25W|https://www.digikey.kr/en/products/detail/yageo/MFR-25FBF52-47K/9138173
+eZ|Vishay|CCF55220RFKE36|56-CCF55220RFKE36CT-ND|4158|279|A|6.22×2.29 220Ω 1% 0.5W|https://www.digikey.kr/en/products/detail/vishay-beyschlag-draloric-bc-components/CCF55220RFKE36/21708551
+e|YAGEO|MFR-25FBF52-100K|100KXBK-ND|17541|141|A|6.3×2.4 1% 0.25W|https://www.digikey.kr/en/products/detail/yageo/MFR-25FBF52-100K/13473
+mem|YAGEO|MFR-25FBF52-6K34|6.34KXBK-ND|7137|144|X|6.3×2.4 6.34kΩ 1%는 요구 0.1% 미달; 구매 제외|https://www.digikey.kr/en/products/detail/yageo/MFR-25FBF52-6K34/13181
+b|TE Connectivity|YR1B2K0CC|1712-YR1B2K0CCCT-ND|10637|1455|A|6.3×2.3 2kΩ 0.1% 0.25W|https://www.digikey.kr/en/products/detail/te-connectivity-passive-product/YR1B2K0CC/18069429
+O|YAGEO|NKN200JT-73-0R47|0.47CECT-ND|3927|994|A|15.5×5.3 비유도 0.47Ω 2W 5%|https://www.digikey.kr/en/products/detail/yageo/NKN200JT-73-0R47/2208275
+p2:3|Vishay Dale|RS02B3R000FB12|541-RS02B3R000FB12-ND|197|5402|X|14.22×4.75 3Ω 1% 3W 일반 권선; 2.94Ω 아님·저유도 미확인|https://www.digikey.kr/en/products/detail/vishay-dale/RS02B3R000FB12/26752494
+d2|KOA Speer|MF1/4CC1002F|2019-MF1/4CC1002F-ND|1295|340|A|6.3×2.3 1% 0.25W|https://www.digikey.kr/en/products/detail/koa-speer-electronics-inc/MF1-4CC1002F/21679982
+c|TE Connectivity|YR1B11KCC|1712-YR1B11KCCCT-ND|2267|1469|A|6.3×2.3 11kΩ 0.1% 0.25W|https://www.digikey.kr/en/products/detail/te-connectivity-passive-product/YR1B11KCC/2390691
+r11|TE Connectivity|YR1B10KCC|A105970CT-ND|42740|1310|A|6.3×2.3 10kΩ 0.1% 0.25W|https://www.digikey.kr/en/products/detail/te-connectivity-passive-product/YR1B10KCC/2389737
+sU|TI|OPA551PA|OPA551PA-ND|2000|11177|A|DIP-8 P7.62|https://www.digikey.kr/ko/products/detail/texas-instruments/OPA551PA/295612
+sST|STMicroelectronics|LM317T|497-1575-5-ND|104205|1592|B|TO-220 TI 대신 ST 후보; ADJ OUT IN·강하전압·열보호·동작영역 확인|https://www.digikey.kr/ko/products/detail/stmicroelectronics/LM317T/591677
+ad|Cincon|TRH70A360-01E03 VI|2034-TRH70A360-01E03VI-ND|78|65739|B|36V 2A 5.5/2.1; ±1%·저리플·과전류·3160µF 기동 미확인. AC 코드 별도|https://www.digikey.kr/en/products/detail/cincon-electronics-co-ltd/TRH70A360-01E03-VI/12168133
+-|5.5mm 2.1mm panel 48V DC jack|||||X|어댑터 확정 후 선정|
+-|5x20 1.5A time delay DC 48V fuse|||||X|AC 전용 제외. DC 차단 정격 확인|
+vol|Alps Alpine|RK09712200HA|4809-RK09712200HA-ND|191|6680|B|2련 로그 10k 축·고정·배선 확인|https://www.digikey.kr/en/products/detail/alps-alpine/RK09712200HA/21721576
+-|stereo headphone DC protection DPDT delay|||||X|단순 릴레이로 대체 불가|
+-|R-78HB12-0.5|||||X|P1B 보드 BOM에 포함|
+-|extruded heatsink 1.5 C per W|||||X|SK 85 75 SA, 전체 BOM 및 element14 별도 목록 참조|
+toi|Bergquist|SPK10-0.006-00-90|BER119-ND|11750|1003|B|절연 패드만; 부싱과 나사 별도|https://www.digikey.kr/en/products/detail/bergquist/SPK10-0-006-00-90/201941
+ins2|Keystone|4724|36-4724-ND|6924|10145|B|TO-220 키트 절연·열저항 및 나사 확인|https://www.digikey.kr/en/products/detail/keystone-electronics/4724/109792
+li|Amphenol|ACJD-RED|889-1807-ND|512|9968|B|우측 RCA 패널|https://www.digikey.kr/en/products/detail/amphenol-audio/ACJD-RED/7105412
+li2|Amphenol|ACJD-WHT|889-1808-ND|115|9968|B|좌측 RCA 패널|https://www.digikey.kr/ko/products/detail/amphenol-audio/ACJD-WHT/7105413
+jack|Switchcraft|MN114BX|SC1566-ND|336|16363|B|6.35mm TRS 패널 절연 및 슬리브 확인|https://www.digikey.kr/en/products/detail/switchcraft-inc/MN114BX/1289523
+-|2.54mm female jumper wire harness|||||X|길이·전류·상대 커넥터 확정 필요|
+-|3D printed case 05P|||||X|05P 출력물 사용|
+-|panel fuse holder 5x20 DC|||||X|3mm 패널 및 홀더 외경·DC 정격 실측|
+-|7 wire insulated splice|||||X|RS 출력과 필터·앰프 공통 양극|
+-|8 wire insulated splice|||||X|필터 음극과 DC 음극·좌우 귀환·잭 슬리브|
+-|hook-up wire|||||X|배선 길이와 단자 허용 전선 규격 확인|
+rs|Vishay Dale|MRA-05R2200FE12|MRA05-.22-ND|230|10947|B|4W 비유도 14.27×4.24; 시동 펄스 내량 검토 전 발주 보류|https://www.digikey.kr/en/products/detail/vishay-dale/MRA-05R2200FE12/953762
+cf1|Nichicon|LGU1J222MELZ|493-7170-ND|349|6885|B|Ø22×37 이하 P10 실물·ESR·극성 확인|https://www.digikey.kr/ko/products/detail/nichicon/LGU1J222MELZ/2540650
+cf2|WIMA|MKS2D031001A00JSSD|1928-MKS2D031001A00JSSD-ND|17012|922|B|7.2×2.5 P5 리드 위로|https://www.digikey.kr/en/products/detail/wima/MKS2D031001A00JSSD/19251040
+rb|Vishay|MBE04140C4701FC100|BC4534CT-ND|991|1023|B|11.9×4.2 금속피막 1W|https://www.digikey.kr/en/products/detail/vishay-beyschlag-draloric-bc-components/MBE04140C4701FC100/7350440
+-|M3 solder lug|||||X|필터 브래킷 체결·절연 부자재 별도|

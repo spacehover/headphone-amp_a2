@@ -1,0 +1,31 @@
+Reference,Value,Footprint,Board_X_mm,Board_Y_mm
+Q1,IRFP240PBF,A2:TO-247-3_Vertical_D1.90,52,4
+U2,LM317T,Package_TO_SOT_THT:TO-220-3_Vertical,88,4.82
+U1,OPA551PA,Package_DIP:DIP-8_W7.62mm,30,20
+R1,47k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,16,36
+R2,220,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,41.84,11
+R3,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,52,24
+R4,6.34k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,46,31
+R5,2k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,16,17
+R6,0.47R / 2W,Resistor_THT:R_Axial_Power_L20.0mm_W6.4mm_P25.40mm,85,60
+R7,2.94R / 3W,Resistor_THT:R_Axial_Power_L20.0mm_W6.4mm_P25.40mm,90.54,16
+R8,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,94,67
+R10,11k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,10,10
+R11,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,10,60
+C1,2.2u film,Capacitor_THT:C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4,10,47
+C2,100p,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,30,35
+C3,4700u / 50V,Capacitor_THT:CP_Radial_D25.0mm_P10.00mm_SnapIn,78,41
+C4,100u / 50V,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,12,27
+C5,47u / 50V,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,25,63
+C6,100n,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,37.62,16
+C7,10u,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,30,10
+C8,470u,Capacitor_THT:CP_Radial_D16.0mm_P7.50mm,69,17
+D1,BZX55C10,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,52,18
+J1,LINE IN,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,4,30
+P1,External volume header 1x03,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,4,41
+J2,TO P1B,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,115,71
+J3,DC IN,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,115,29
+H1,NPTH M3,MountingHole:MountingHole_3.2mm_M3,5,5
+H2,NPTH M3,MountingHole:MountingHole_3.2mm_M3,115,5
+H3,NPTH M3,MountingHole:MountingHole_3.2mm_M3,5,79
+H4,NPTH M3,MountingHole:MountingHole_3.2mm_M3,115,79

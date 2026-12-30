@@ -1,0 +1,22 @@
+01_left (169.0, 181.0, 72.0) 10822 triangles 186.8 cm3
+02_right (169.0, 181.0, 72.0) 10344 triangles 185.3 cm3
+03_lid_print_2 (164.0, 187.0, 3.0) 9636 triangles 71.6 cm3
+04_volume (164.0, 72.0, 3.0) 4032 triangles 34.9 cm3
+05_headphone (164.0, 72.0, 3.0) 720 triangles 35.0 cm3
+optional_blank (164.0, 72.0, 3.0) 540 triangles 35.3 cm3
+07_rear_rca_pilot (164.0, 72.0, 3.0) 974 triangles 35.2 cm3
+optional_rear_rca_trial (164.0, 72.0, 3.0) 974 triangles 34.8 cm3
+07_rear_dc_pilot (164.0, 72.0, 3.0) 1708 triangles 35.1 cm3
+optional_rear_dc_trial (164.0, 72.0, 3.0) 1708 triangles 34.4 cm3
+00_fit_test (150.0, 22.0, 14.0) 1196 triangles 9.1 cm3
+06_foot_print_8 (18.0, 18.0, 10.0) 124 triangles 2.5 cm3
+08_RC_carrier (61.0, 72.0, 13.4) 2608 triangles 19.4 cm3
+SK85 160x75x40 clearance OK; M3 from front/bottom: [(10, 15), (10, 42), (150, 15), (150, 42)]
+P1B 52x82 / four bosses / major package envelopes checked
+Left tray / side mounting / rear jack clearance OK
+SK85 160x75x40 clearance OK; M3 from front/bottom: [(10, 15), (10, 42), (150, 15), (150, 42)]
+RC: 4 tray slots and carrier bores aligned
+Right tray / side mounting / rear jack clearance OK
+Seam, covers, pilot and trial rear panel bores OK
+A2_channel-NPTH.drl NPTH match
+Envelope checks passed

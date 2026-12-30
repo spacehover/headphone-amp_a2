@@ -1,0 +1,41 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A2 / Rev C · 조립 미리보기</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#edf1f2;color:#142c39;font:15px system-ui}header,footer{position:absolute;left:5vw;right:5vw;pointer-events:none}header{top:5vh}footer{bottom:4vh}h1{font-size:clamp(21px,3vw,38px);letter-spacing:-.04em;margin:4px 0}small{font-weight:700;letter-spacing:2px;color:#23615e}canvas{width:100vw;height:100dvh;display:block;touch-action:none;cursor:grab}button{background:#fff;color:#183747;border:1px solid #c4d0d2;border-radius:7px;font-weight:600;padding:10px 14px;margin:2px;pointer-events:auto}button.on{background:#184a50;color:white}p{margin:6px 0;font-size:13px}</style>
+<canvas></canvas><header><small>A2 &nbsp; / &nbsp; REV C &nbsp; • &nbsp; 05P · RC + 보호회로</small><h1>스테레오 헤드폰 앰프</h1><p>328 × 187 × 75 mm 패널 기준 · SK 85 75 SA 포함 폭 414 mm · 발 포함 높이 103 mm</p></header>
+<footer><button class="on">조립</button><button>내부</button><button>분해</button><button>후면</button><button>위에서</button>
+<p>드래그 회전 · 휠 확대 &nbsp; | &nbsp; 후면 RCA 흰색 L · 빨강 R / DC 36V / FUSE / RC · 단자와 방열판은 예시입니다.</p></footer>
+<script>
+const canvas=document.querySelector('canvas'),g=canvas.getContext('webgl',{antialias:true});
+if(!g)throw Error('WebGL required');
+const prog=g.createProgram();
+function shader(type,src){let s=g.createShader(type);g.shaderSource(s,src);g.compileShader(s);if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(s));g.attachShader(prog,s)}
+shader(g.VERTEX_SHADER,`attribute vec3 p,n;uniform vec3 off,tint,scale;uniform mat3 rot;varying vec3 col;
+void main(){vec3 q=rot*(p+off-vec3(164.,90.,43.)); gl_Position=vec4(q*scale,1.);
+vec3 N=normalize(rot*n);float light=.64+.39*max(0.,dot(N,normalize(vec3(-.4,.75,-.55))))+.15*max(0.,n.z);
+col=tint*light+vec3(.11)*pow(max(0.,dot(N,normalize(vec3(-.25,.4,-1.)))),18.);}`);
+shader(g.FRAGMENT_SHADER,'precision mediump float; varying vec3 col; void main(){gl_FragColor=vec4(col,1.);}');
+g.linkProgram(prog);g.useProgram(prog);g.enable(g.DEPTH_TEST);
+let loc=name=>g.getUniformLocation(prog,name),P=g.getAttribLocation(prog,'p'),N=g.getAttribLocation(prog,'n');g.enableVertexAttribArray(P);g.enableVertexAttribArray(N);
+const objects=DATA_HERE.map(([bin,color,offset,group])=>{
+const data=new Float32Array(Uint8Array.from(atob(bin),c=>c.charCodeAt(0)).buffer),buf=g.createBuffer();
+g.bindBuffer(g.ARRAY_BUFFER,buf);g.bufferData(g.ARRAY_BUFFER,data,g.STATIC_DRAW);
+return {buf,color:color.match(/../g).map(x=>parseInt(x,16)/255),offset,group,count:data.length/6}});
+let yaw=.49,pitch=.52,zoom=1,mode=0;
+function draw(){
+const w=canvas.width,h=canvas.height,k=Math.min(w/(mode===2?585:509),h/(mode===2?510:390))*zoom;
+g.viewport(0,0,w,h);g.clearColor(.926,.945,.95,1);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT);
+let a=Math.cos(yaw),b=Math.sin(yaw),c=Math.cos(pitch),d=Math.sin(pitch);
+g.uniformMatrix3fv(loc('rot'),false,[a,-b*d,-b*c,b,a*d,a*c,0,c,-d]);
+g.uniform3f(loc('scale'),2*k/w,2*k/h,.002);
+for(const o of objects){if((mode===1||mode===4)&&o.group===1)continue;
+g.uniform3fv(loc('off'),mode===2?o.offset.map((x,i)=>x-(i===2?25:0)):[0,0,0]);g.uniform3fv(loc('tint'),o.color);
+g.bindBuffer(g.ARRAY_BUFFER,o.buf);g.vertexAttribPointer(P,3,g.FLOAT,false,24,0);g.vertexAttribPointer(N,3,g.FLOAT,false,24,12);g.drawArrays(g.TRIANGLES,0,o.count)}}
+function size(){canvas.width=canvas.clientWidth*devicePixelRatio;canvas.height=canvas.clientHeight*devicePixelRatio;draw()}
+onresize=size;size();
+let drag=null;canvas.onpointerdown=e=>{drag=e;canvas.setPointerCapture(e.pointerId)};
+canvas.onpointermove=e=>{if(!drag)return;yaw+=(e.clientX-drag.clientX)*.009;pitch=Math.min(1.57,Math.max(-1.57,pitch+(e.clientY-drag.clientY)*.009));drag=e;draw()};
+canvas.onpointerup=canvas.onpointercancel=()=>drag=null;
+canvas.onwheel=e=>{e.preventDefault();zoom=Math.max(.5,Math.min(4,zoom*Math.exp(-e.deltaY*.001)));draw()};
+const btn=document.querySelectorAll('button');btn.forEach((v,i)=>v.onclick=()=>{btn[mode].className='';mode=i;v.className='on';yaw=[.49,-.4,.48,3.33,0][i];pitch=[.52,1.04,.64,.26,Math.PI/2][i];zoom=1;draw()});
+if(location.hash==='#rc')btn[4].click();
+if(location.hash==='#rear')btn[3].click();
+</script></html>

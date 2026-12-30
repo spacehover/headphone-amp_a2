@@ -1,0 +1,25 @@
+Comment,Designator,Footprint,LCSC Part #
+2.2u film >=63V,C1,C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4,
+100p C0G,C2,C_Disc_D5.0mm_W2.5mm_P5.00mm,C600229
+4700u 50V 105C low ESR,C3,CP_Radial_D25.0mm_P10.00mm_SnapIn,C45663
+100u 50V,C4,CP_Radial_D10.0mm_P5.00mm,C1579933
+47u 50V,C5,CP_Radial_D8.0mm_P3.50mm,C473223
+100n X7R 100V,C6,C_Disc_D5.0mm_W2.5mm_P5.00mm,C1620208
+10u 63V,C7,CP_Radial_D6.3mm_P2.50mm,C1580203
+470u 63V,C8,CP_Radial_D16.0mm_P7.50mm,C5115498
+BZX55C10 10V,D1,D_DO-35_SOD27_P7.62mm_Horizontal,C2519
+Header 1x02 2.54 vertical,"J1,J2,J3",PinHeader_1x02_P2.54mm_Vertical,C53055672
+Header 1x03 2.54 vertical,P1,PinHeader_1x03_P2.54mm_Vertical,C2932698
+IRFP240PBF,Q1,TO-247-3_Vertical_D1.90,
+47k 1% 0.25W,R1,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,C2441553
+220R >=0.5W,R2,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,
+100k 1% 0.25W,R3,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,C2903230
+6.34k 0.1% >=0.25W,R4,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,C1420706
+2k 0.1% >=0.25W,R5,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,C3470889
+0.47R 2W non-inductive,R6,R_Axial_Power_L20.0mm_W6.4mm_P25.40mm,
+2.94R 1% 3W low-inductance,R7,R_Axial_Power_L20.0mm_W6.4mm_P25.40mm,
+10k 1% 0.25W,R8,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,C2903232
+11k 0.1% 0.25W,R10,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,
+10k 0.1% >=0.25W,R11,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,C1781967
+OPA551PA,U1,DIP-8_W7.62mm,C1346103
+LM317T,U2,TO-220-3_Vertical,

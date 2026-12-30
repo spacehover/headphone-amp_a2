@@ -1,0 +1,2168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>A2_Protect.kicad_sch</source>
+    <date>2026-12-30T17:06:15</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>A2 Stereo Protection</title>
+        <company/>
+        <rev>P1B</rev>
+        <date/>
+        <source>A2_Protect.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>1u 100V</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="C1" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a6a69eb3-faec-5112-862a-08e03e947c25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10u 25V</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="C2" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>98af1e5d-5057-51c2-828e-23169b149ccb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="C3" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c015d52d-e5d6-5d99-9474-6a350d1a2918</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="C4" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>be29085a-9d3e-53f8-8f3a-e9051893fa52</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>4.7u 50V</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="C5" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>776c8d6d-8bf7-524f-a796-da77dbf408dc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>2.2u 50V</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="C6" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>838492d0-2565-5e25-9181-6dd442c34bad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>4.7u 50V</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="C7" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a7b05c9-66d0-5f4a-83a0-fe1aac3bc1aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>2.2u 50V</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="C8" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96178d3f-a8fc-5b90-a623-dbf11da40928</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>10n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="C9" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5b8c990-0cc3-5733-b709-756429569ab6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>10u film 5%</value>
+      <footprint>Capacitor_THT:C_Rect_L29.0mm_W13.0mm_P27.50mm_MKT</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Rect_L29.0mm_W13.0mm_P27.50mm_MKT</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="C10" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0cb293bb-26c8-5831-965c-193290901bc4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>B5819W</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="D1" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>445833a2-9745-5fde-ab86-8fcfd8f223e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>1N4148W</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="D2" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>739d5909-2536-58d5-a621-d4cd887dcf25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>BZT52C12</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="D3" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>35d4cf54-72fe-54d8-ab0a-132f5369cad2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>GREEN</value>
+      <footprint>LED_SMD:LED_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">LED_SMD:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="D4" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af4a0ab5-4c4e-55f7-9052-14aaa3f7c486</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>1N4148W</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="D5" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6029b900-0ecf-5f6e-857a-c4c24a110655</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H1">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="H1" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9032d72c-f54c-5bad-b0ba-55a09219a72f</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H2">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="H2" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57b61165-7247-5402-bb36-61f1069c5072</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H3">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="H3" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e5140c6e-e2f6-585d-8376-e4f57b4629a9</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H4">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="H4" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77802828-140d-5086-bb86-75b554461b12</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>BUS</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="J1" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe65c980-084c-5e47-8162-e5eede981601</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>LEFT</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="J2" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0516b34e-a390-5672-929a-3bc493cd1c45</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>RIGHT</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="J3" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6078b757-b138-5ece-93a1-e80396234c8e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="K1">
+      <value>G5V-2 DC12</value>
+      <footprint>Relay_THT:Relay_DPDT_Omron_G5V-2</footprint>
+      <fields>
+        <field name="Footprint">Relay_THT:Relay_DPDT_Omron_G5V-2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="K1" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a99835c6-bbc1-5704-9324-0883563368db</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="6"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="9"/>
+            <pin num="1"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>2N7002</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="Q1" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7b0d5ff2-5137-5184-ba5c-2f9569afcf22</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>2N7002</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="Q2" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ad8ee6cb-e19d-5fe5-9f3e-244af40f3ce8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q3">
+      <value>2N7002</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="Q3" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b80706cf-3a7f-515d-8a77-b8f91d757a04</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>196k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R1" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f4e5601d-120e-5d53-8b80-e10afb2c2839</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R2" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>547b0007-87cf-59af-bf5a-1a0a240aa2b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>68k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R3" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c9e8eba1-39dc-51cb-95b6-dae88d68c19b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R4" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>63224a00-b99b-57e3-8b64-e7b482df8e03</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>196k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R5" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d535976-6e7f-5909-aab7-159e5702cd50</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R6" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e7b89ee2-d0f7-51f2-93ba-357bd8e0de56</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>68k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R7" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>18baf1ab-c5ac-5cae-ae7d-b9ca2f0dd719</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R8" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9936a320-6f1b-53e0-a3ac-dfe469577968</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>20k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R9" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>255b06c8-36ad-5990-b1df-9823a09e12b1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>301R</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R10" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>979f64ad-ab11-57ea-abae-c7c06569d022</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R11" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c9dee5a8-b074-5063-9b5f-228cf4b92e4a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>71.5k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R12" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>80865a8a-714a-5caa-bb67-e7a5ce4c40d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R13" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0da0d420-359f-5173-9b4a-b8ca2361c088</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R14" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d26a8431-d44a-597d-8568-f28d37ccfe74</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R15" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f38ad51a-bc9a-5be9-8040-4eff7b0a9687</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>100R</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R16" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>97f6c10d-f6f0-58b4-a0a0-d7eb3ff7d4d5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>2.7M</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R17" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>24adb616-debb-59c5-a02d-7e800dd81568</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>3.9M</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R18" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e99fa81-d461-58d4-9812-dd74dba63f2a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>15k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R19" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b45436d4-4e33-57e8-adf4-bbd0bae2c72d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>220k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R20" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bdce42a6-9a2c-5cf8-ab6e-e65d771321bc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R21" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2aa9ca3c-84d2-59b2-8be8-e317213c1258</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R22" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>27c902d7-9562-52d5-9c94-678cb78e7ad7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>390R 0.75W</value>
+      <footprint>Resistor_SMD:R_2010_5025Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2010_5025Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R23" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b370fbc3-54d6-56f6-bb73-c44447f8304c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>390R 0.75W</value>
+      <footprint>Resistor_SMD:R_2010_5025Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2010_5025Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R24" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2ba8412a-7f58-529e-a01d-8bf11b2fc495</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>47R 5W</value>
+      <footprint>Resistor_THT:R_Axial_Power_L25.0mm_W9.0mm_P30.48mm</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_Power_L25.0mm_W9.0mm_P30.48mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R25" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e1f26e82-8459-5a06-9390-36bfb0b7034f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R26">
+      <value>47R 5W</value>
+      <footprint>Resistor_THT:R_Axial_Power_L25.0mm_W9.0mm_P30.48mm</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_Power_L25.0mm_W9.0mm_P30.48mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="R26" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>248659ff-d57b-54c5-a982-bc914361f364</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>R-78HB12-0.5</value>
+      <footprint>Converter_DCDC:Converter_DCDC_RECOM_R-78HB-0.5_THT</footprint>
+      <fields>
+        <field name="Footprint">Converter_DCDC:Converter_DCDC_RECOM_R-78HB-0.5_THT</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="U1" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bf08a743-1943-59b0-a7f0-54eae8cc3ba8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>LM339B</value>
+      <footprint>Package_SO:SOIC-14_3.9x8.7mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-14_3.9x8.7mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="U2" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e96e94b-e3fd-561a-af35-663b9075d6f3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="7"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="14"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="13"/>
+            <pin num="3"/>
+            <pin num="12"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="8"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>LM393B</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Protect" part="U3" description=""/>
+      <property name="Sheetname" value="A2_Protect"/>
+      <property name="Sheetfile" value="A2_Protect.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>210fb2a8-0488-5e35-aa42-30d4513ae0e4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="7"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Protect" part="C1">
+      <fields>
+        <field name="Reference">C1</field>
+        <field name="Value">1u 100V</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="C10">
+      <fields>
+        <field name="Reference">C10</field>
+        <field name="Value">10u film 5%</field>
+        <field name="Footprint">Capacitor_THT:C_Rect_L29.0mm_W13.0mm_P27.50mm_MKT</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="C2">
+      <fields>
+        <field name="Reference">C2</field>
+        <field name="Value">10u 25V</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="C3">
+      <fields>
+        <field name="Reference">C3</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="C4">
+      <fields>
+        <field name="Reference">C4</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="C5">
+      <fields>
+        <field name="Reference">C5</field>
+        <field name="Value">4.7u 50V</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="C6">
+      <fields>
+        <field name="Reference">C6</field>
+        <field name="Value">2.2u 50V</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="C7">
+      <fields>
+        <field name="Reference">C7</field>
+        <field name="Value">4.7u 50V</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="C8">
+      <fields>
+        <field name="Reference">C8</field>
+        <field name="Value">2.2u 50V</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="C9">
+      <fields>
+        <field name="Reference">C9</field>
+        <field name="Value">10n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="D1">
+      <fields>
+        <field name="Reference">D1</field>
+        <field name="Value">B5819W</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="D2">
+      <fields>
+        <field name="Reference">D2</field>
+        <field name="Value">1N4148W</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="D3">
+      <fields>
+        <field name="Reference">D3</field>
+        <field name="Value">BZT52C12</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="D4">
+      <fields>
+        <field name="Reference">D4</field>
+        <field name="Value">GREEN</field>
+        <field name="Footprint">LED_SMD:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="D5">
+      <fields>
+        <field name="Reference">D5</field>
+        <field name="Value">1N4148W</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="H1">
+      <fields>
+        <field name="Reference">H1</field>
+        <field name="Value">M3</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="Protect" part="H2">
+      <fields>
+        <field name="Reference">H2</field>
+        <field name="Value">M3</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="Protect" part="H3">
+      <fields>
+        <field name="Reference">H3</field>
+        <field name="Value">M3</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="Protect" part="H4">
+      <fields>
+        <field name="Reference">H4</field>
+        <field name="Value">M3</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="Protect" part="J1">
+      <fields>
+        <field name="Reference">J1</field>
+        <field name="Value">BUS</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+BUS" type="passive"/>
+        <pin num="2" name="0V" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="J2">
+      <fields>
+        <field name="Reference">J2</field>
+        <field name="Value">LEFT</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="J3">
+      <fields>
+        <field name="Reference">J3</field>
+        <field name="Value">RIGHT</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="K1">
+      <fields>
+        <field name="Reference">K1</field>
+        <field name="Value">G5V-2 DC12</field>
+        <field name="Footprint">Relay_THT:Relay_DPDT_Omron_G5V-2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+        <pin num="6" name="" type="passive"/>
+        <pin num="8" name="" type="passive"/>
+        <pin num="9" name="" type="passive"/>
+        <pin num="11" name="" type="passive"/>
+        <pin num="13" name="" type="passive"/>
+        <pin num="16" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="Q1">
+      <fields>
+        <field name="Reference">Q1</field>
+        <field name="Value">2N7002</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="Q2">
+      <fields>
+        <field name="Reference">Q2</field>
+        <field name="Value">2N7002</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="Q3">
+      <fields>
+        <field name="Reference">Q3</field>
+        <field name="Value">2N7002</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R1">
+      <fields>
+        <field name="Reference">R1</field>
+        <field name="Value">196k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R10">
+      <fields>
+        <field name="Reference">R10</field>
+        <field name="Value">301R</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R11">
+      <fields>
+        <field name="Reference">R11</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R12">
+      <fields>
+        <field name="Reference">R12</field>
+        <field name="Value">71.5k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R13">
+      <fields>
+        <field name="Reference">R13</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R14">
+      <fields>
+        <field name="Reference">R14</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R15">
+      <fields>
+        <field name="Reference">R15</field>
+        <field name="Value">47k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R16">
+      <fields>
+        <field name="Reference">R16</field>
+        <field name="Value">100R</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R17">
+      <fields>
+        <field name="Reference">R17</field>
+        <field name="Value">2.7M</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R18">
+      <fields>
+        <field name="Reference">R18</field>
+        <field name="Value">3.9M</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R19">
+      <fields>
+        <field name="Reference">R19</field>
+        <field name="Value">15k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R2">
+      <fields>
+        <field name="Reference">R2</field>
+        <field name="Value">100k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R20">
+      <fields>
+        <field name="Reference">R20</field>
+        <field name="Value">220k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R21">
+      <fields>
+        <field name="Reference">R21</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R22">
+      <fields>
+        <field name="Reference">R22</field>
+        <field name="Value">1M</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R23">
+      <fields>
+        <field name="Reference">R23</field>
+        <field name="Value">390R 0.75W</field>
+        <field name="Footprint">Resistor_SMD:R_2010_5025Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R24">
+      <fields>
+        <field name="Reference">R24</field>
+        <field name="Value">390R 0.75W</field>
+        <field name="Footprint">Resistor_SMD:R_2010_5025Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R25">
+      <fields>
+        <field name="Reference">R25</field>
+        <field name="Value">47R 5W</field>
+        <field name="Footprint">Resistor_THT:R_Axial_Power_L25.0mm_W9.0mm_P30.48mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R26">
+      <fields>
+        <field name="Reference">R26</field>
+        <field name="Value">47R 5W</field>
+        <field name="Footprint">Resistor_THT:R_Axial_Power_L25.0mm_W9.0mm_P30.48mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R3">
+      <fields>
+        <field name="Reference">R3</field>
+        <field name="Value">68k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R4">
+      <fields>
+        <field name="Reference">R4</field>
+        <field name="Value">100k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R5">
+      <fields>
+        <field name="Reference">R5</field>
+        <field name="Value">196k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R6">
+      <fields>
+        <field name="Reference">R6</field>
+        <field name="Value">100k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R7">
+      <fields>
+        <field name="Reference">R7</field>
+        <field name="Value">68k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R8">
+      <fields>
+        <field name="Reference">R8</field>
+        <field name="Value">100k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="R9">
+      <fields>
+        <field name="Reference">R9</field>
+        <field name="Value">20k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="U1">
+      <fields>
+        <field name="Reference">U1</field>
+        <field name="Value">R-78HB12-0.5</field>
+        <field name="Footprint">Converter_DCDC:Converter_DCDC_RECOM_R-78HB-0.5_THT</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="U2">
+      <fields>
+        <field name="Reference">U2</field>
+        <field name="Value">LM339B</field>
+        <field name="Footprint">Package_SO:SOIC-14_3.9x8.7mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="B_OUT" type="open_collector"/>
+        <pin num="2" name="A_OUT" type="open_collector"/>
+        <pin num="3" name="VCC" type="passive"/>
+        <pin num="4" name="A-" type="passive"/>
+        <pin num="5" name="A+" type="passive"/>
+        <pin num="6" name="B-" type="passive"/>
+        <pin num="7" name="B+" type="passive"/>
+        <pin num="8" name="D-" type="passive"/>
+        <pin num="9" name="D+" type="passive"/>
+        <pin num="10" name="C-" type="passive"/>
+        <pin num="11" name="C+" type="passive"/>
+        <pin num="12" name="GND" type="passive"/>
+        <pin num="13" name="C_OUT" type="open_collector"/>
+        <pin num="14" name="D_OUT" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="Protect" part="U3">
+      <fields>
+        <field name="Reference">U3</field>
+        <field name="Value">LM393B</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A_OUT" type="open_collector"/>
+        <pin num="2" name="A-" type="passive"/>
+        <pin num="3" name="A+" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="B+" type="passive"/>
+        <pin num="6" name="B-" type="passive"/>
+        <pin num="7" name="B_OUT" type="open_collector"/>
+        <pin num="8" name="VCC" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Protect">
+      <uri>${KIPRJMOD}/Protect.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/BUS" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="+BUS_1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="IN_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/CLAMP" class="Default">
+      <node ref="D2" pin="1" pintype="passive"/>
+      <node ref="D3" pin="1" pintype="passive"/>
+    </net>
+    <net code="3" name="/COIL" class="Default">
+      <node ref="D2" pin="2" pintype="passive"/>
+      <node ref="D4" pin="1" pintype="passive"/>
+      <node ref="D5" pin="2" pintype="passive"/>
+      <node ref="K1" pin="16" pintype="passive"/>
+      <node ref="Q3" pin="3" pintype="passive"/>
+    </net>
+    <net code="4" name="/DIS" class="Default">
+      <node ref="Q2" pin="3" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/GATE" class="Default">
+      <node ref="D1" pin="2" pintype="passive"/>
+      <node ref="Q3" pin="1" pintype="passive"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="B_OUT_7" pintype="open_collector"/>
+    </net>
+    <net code="6" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="0V_2" pintype="passive"/>
+      <node ref="Q1" pin="2" pintype="passive"/>
+      <node ref="Q2" pin="2" pintype="passive"/>
+      <node ref="Q3" pin="2" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+      <node ref="R24" pin="2" pintype="passive"/>
+      <node ref="R25" pin="2" pintype="passive"/>
+      <node ref="R26" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U2" pin="12" pinfunction="GND_12" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="GND_4" pintype="passive"/>
+    </net>
+    <net code="7" name="/HI" class="Default">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="B+_7" pintype="passive"/>
+      <node ref="U2" pin="9" pinfunction="D+_9" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="A-_2" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="B-_6" pintype="passive"/>
+    </net>
+    <net code="8" name="/LED" class="Default">
+      <node ref="D4" pin="2" pintype="passive"/>
+      <node ref="D5" pin="1" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+    </net>
+    <net code="9" name="/LO" class="Default">
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="C-_10" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="A-_4" pintype="passive"/>
+    </net>
+    <net code="10" name="/L_COM" class="Default">
+      <node ref="J2" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="K1" pin="4" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="11" name="/L_DC" class="Default">
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="A+_5" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="B-_6" pintype="passive"/>
+    </net>
+    <net code="12" name="/L_LP" class="Default">
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+    <net code="13" name="/L_NC" class="Default">
+      <node ref="K1" pin="6" pintype="passive"/>
+      <node ref="R25" pin="1" pintype="passive"/>
+    </net>
+    <net code="14" name="/L_NO" class="Default">
+      <node ref="J2" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="K1" pin="8" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+    </net>
+    <net code="15" name="/OK" class="Default">
+      <node ref="D1" pin="1" pintype="passive"/>
+      <node ref="Q1" pin="1" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="B_OUT_1" pintype="open_collector"/>
+      <node ref="U2" pin="13" pinfunction="C_OUT_13" pintype="open_collector"/>
+      <node ref="U2" pin="14" pinfunction="D_OUT_14" pintype="open_collector"/>
+      <node ref="U2" pin="2" pinfunction="A_OUT_2" pintype="open_collector"/>
+      <node ref="U3" pin="1" pinfunction="A_OUT_1" pintype="open_collector"/>
+    </net>
+    <net code="16" name="/RESET" class="Default">
+      <node ref="Q1" pin="3" pintype="passive"/>
+      <node ref="Q2" pin="1" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+    </net>
+    <net code="17" name="/R_COM" class="Default">
+      <node ref="J3" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="K1" pin="13" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+    </net>
+    <net code="18" name="/R_DC" class="Default">
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U2" pin="11" pinfunction="C+_11" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="D-_8" pintype="passive"/>
+    </net>
+    <net code="19" name="/R_LP" class="Default">
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="/R_NC" class="Default">
+      <node ref="K1" pin="11" pintype="passive"/>
+      <node ref="R26" pin="1" pintype="passive"/>
+    </net>
+    <net code="21" name="/R_NO" class="Default">
+      <node ref="J3" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="K1" pin="9" pintype="passive"/>
+      <node ref="R24" pin="1" pintype="passive"/>
+    </net>
+    <net code="22" name="/TIME" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="B+_5" pintype="passive"/>
+    </net>
+    <net code="23" name="/UV" class="Default">
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="R22" pin="1" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="A+_3" pintype="passive"/>
+    </net>
+    <net code="24" name="/V12" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="D3" pin="2" pintype="passive"/>
+      <node ref="K1" pin="1" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="OUT_3" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="VCC_3" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="VCC_8" pintype="passive"/>
+    </net>
+  </nets>
+</export>

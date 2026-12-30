@@ -1,0 +1,56 @@
+P1B analog control bench
+Vb BUS 0 PWL(0 0 .01 35.62)
+Breg V12 0 V=12*min(1,max(0,(v(BUS)-15)/2))
+.model oc sw(ron=55 roff=1e12 vt=0 vh=0.0001)
+.model fet sw(ron=4 roff=1e12 vt=2 vh=.01)
+.model sd d(is=5u n=1.2)
+Rcoil V12 COIL 288
+Cgate GATE 0 100p
+Creset RESET 0 100p
+VL L_COM 0 PWL(0 0 18 0 18.001 2 18.5 2 18.501 0)
+VR R_COM 0 PWL(0 0 18 0 18.001 2 18.5 2 18.501 0)
+C1 BUS 0 1u
+C2 V12 0 10u
+SU2A OK 0 LO L_DC oc
+SU2B OK 0 L_DC HI oc
+SU2C OK 0 LO R_DC oc
+SU2D OK 0 R_DC HI oc
+SU3A OK 0 HI UV oc
+SU3B GATE 0 HI tm oc
+C3 V12 0 100n
+C4 V12 0 100n
+R1 L_COM L_LP 196k
+R2 V12 L_LP 100k
+R3 0 L_LP 68k
+C5 0 L_LP 4.7u
+R4 L_LP L_DC 100k
+C6 0 L_DC 2.2u
+R5 R_COM R_LP 196k
+R6 V12 R_LP 100k
+R7 0 R_LP 68k
+C7 0 R_LP 4.7u
+R8 R_LP R_DC 100k
+C8 0 R_DC 2.2u
+R9 V12 HI 20k
+R10 HI LO 301
+R11 LO 0 10k
+R12 BUS UV 71.5k
+R13 UV 0 10k
+C9 UV 0 10n
+R14 V12 OK 10k
+SQ1 RESET 0 OK 0 fet
+R15 V12 RESET 47k
+SQ2 DIS 0 RESET 0 fet
+R16 DIS tm 100
+R17 V12 tm 2.7meg
+R18 tm 0 3.9meg
+C10 tm 0 10u
+R19 V12 GATE 15k
+R20 GATE 0 220k
+D1 GATE OK sd
+SQ3 COIL 0 GATE 0 fet
+R21 V12 LED 4.7k
+R22 UV OK 1meg
+.options method=gear reltol=0.0001
+.tran 0.2m 36 0 0.2m
+.end

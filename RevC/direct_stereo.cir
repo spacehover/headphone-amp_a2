@@ -1,0 +1,59 @@
+Rev C stereo power path comparison - direct / left
+.include OPA551_PSPICE_AIO/OPA551.LIB
+.temp 27
+.options reltol=1e-5
+VADAPTER raw 0 DC 36 AC 0
+Rcommon raw cable 0.18
+Lcommon cable bus 1u
+Rreturn sleeve 0 0.02
+.subckt amp vcc ret line out
+RP1 line ret 10k
+C1 line vinp 2.2u
+R1 vref vinp 47k
+R10 vcc vref 11k
+R11 vref ret 10k
+C5 vref ret 47u
+C6 vcc ret 100n
+C7 vcc ret 10u
+R_ESR vcc cap 0.08
+C8 cap ret 470u
+XU1 vinp fb vcc ret drive flag OPA551
+C2 fb drive 100p
+R4 fb sense 6.34k
+R5 fb low 2k
+C4 low ret 100u
+R2 drive gate 220
+R3 gate sense 100k
+D1 sense gate DZ10
+.model DZ10 D(BV=10 IBV=5m Rs=2 Cjo=50p)
+* IRFP240 engineering approximation, not a production/vendor model.
+VQ vcc drain 0
+MQ1 drain gate sense sense VERT W=1u L=1u
+.model VERT NMOS(level=1 VTO=3.5 KP=4 lambda=0.01)
+Cgs gate sense 1170p
+Cgd gate drain 130p
+Cds drain sense 270p
+* LM317: ideal series regulator, ADJ=0, 3 V assumed dropout
+BU2 sense reg I={max(0,min(1.5,(min(1.25,V(sense,ret)-3)-V(reg,ret))*1000))}
+R7 reg ret 2.94
+C3 sense coupled 4700u
+R6 coupled out 0.47
+R8 out ret 10k
+* P1B K1 run: amp J2-1 to COM=NO, NC/R25 or R26 open
+.ends amp
+Vleft lin lg DC 0 AC 1
+Vright rin rg 0
+XL lp lg lin lo amp
+XR rp rg rin ro amp
+RLp bus lp 0.03
+RLg lg 0 0.03
+RRp bus rp 0.03
+RRg rg 0 0.03
+RphoneL lo sleeve 32
+RphoneR ro sleeve 32
+Erail rail 0 rp rg 1
+EL left 0 lo sleeve 1
+ER right 0 ro sleeve 1
+.op
+.ac dec 100 10 100k
+.end

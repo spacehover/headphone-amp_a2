@@ -1,0 +1,44 @@
+A2 Rev C - one channel, maximum volume, relay energised
+.include OPA551_PSPICE_AIO/OPA551.LIB
+.options reltol=1e-5 method=trap
+.temp 27
+VCC vcc 0 36
+VIN line 0 DC 0 AC 1 SIN(0 2.75771645 1000)
+RP1 line 0 10k
+C1 line vinp 2.2u
+R1 vref vinp 47k
+R10 vcc vref 11k
+R11 vref 0 10k
+C5 vref 0 47u
+C6 vcc 0 100n
+C7 vcc 0 10u
+C8 vcc 0 470u
+XU1 vinp fb vcc 0 drive flag OPA551
+C2 fb drive 100p
+R4 fb sense 6.34k
+R5 fb low 2k
+C4 low 0 100u
+R2 drive gate 220
+R3 gate sense 100k
+D1 sense gate DZ10
+.model DZ10 D(BV=10 IBV=5m Rs=2 Cjo=50p)
+* IRFP240 engineering approximation, not a production/vendor model.
+VQ vcc drain 0
+MQ1 drain gate sense sense VERT W=1u L=1u
+.model VERT NMOS(level=1 VTO=3.5 KP=4 lambda=0.01)
+Cgs gate sense 1170p
+Cgd gate drain 130p
+Cds drain sense 270p
+* LM317: ideal series regulator, ADJ=0, 3 V assumed dropout
+BU2 sense reg I={max(0,min(1.5,(min(1.25,V(sense)-3)-V(reg))*1000))}
+R7 reg 0 2.94
+C3 sense coupled 4700u
+R6 coupled out 0.47
+R8 out 0 10k
+* P1B K1 run: amp J2-1 to COM=NO, NC/R25 or R26 open
+RLOAD out 0 32
+Ccable out 0 1f
+.op
+.ac dec 100 1 100Meg
+.tran 2u 10m 0 2u
+.end

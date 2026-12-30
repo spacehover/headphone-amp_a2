@@ -1,0 +1,23 @@
+﻿Item,Qty,Notes
+DC adapter,1,저리플 절연 정전압 36V ±1% 2A 전류 제한 및 단락 보호; 두 채널 동시 기동·단락 보호 확인
+DC jack,1,어댑터 플러그 치수와 극성 및 DC 정격 확인
+Fuse insert,1,5x20 지연형 1.5A DC 48V 이상 차단용량 확인
+Volume,1,10k A형 스테레오 2련
+Protection,1,P1B 보호 보드: 스테레오 DPDT NC/NO 1A 이상 break-before-make 양극성 DC 감시 8초 이상 지연 전원 차단 시 즉시 복귀
+Protection supply,1,P1B 보호 보드 U1에 포함, 별도 구매 없음
+Heatsink,2,채널당 Q1과 U2 공용 자연대류 1.5°C/W 이하
+TO-247 insulation,2,절연 패드 부싱 고정구
+TO-220 insulation,2,절연 패드 부싱 고정구
+Line input,1,스테레오 입력 단자 세트
+Headphone jack,1,절연형 스테레오 잭 슬리브는 DC 잭 음극 분기점으로 독립 귀환
+Harness,1,2.54mm 암 2핀 6개 및 3핀 2개와 배선 세트
+Enclosure,1,케이스 05P 기판 보스 8곳 및 M3 나사
+Panel fuse holder,1,후면 3mm 패널용 5×20 절연형 DC 48V 이상 정격 및 터미널 절연
+Positive splice,1,RS 뒤 +BUS 7선 절연 공통점
+Star splice,1,DC 음극·양 J3-2·슬리브·필터 귀환용 8선 절연 공통점
+DC wiring,1,좌우 독립 꼬임쌍 2조 및 퓨즈 배선·절연 슬리브·케이블 타이
+RS,1,0.22Ω 2W 이상 저유도·펄스 검토 직렬
+CF1,1,2200µF 63V Ø22 스냅인 극성 주의
+CF2,1,100nF 100V 필름 병렬
+RB,1,4.7kΩ 1W 방전저항 병렬
+RC hardware,1,M3×14 4조 및 와셔·너트 / M3×8 4개와 절연 납땜 러그 / 2.5mm 내열 타이 2개 / 절연 슬리브·완충재
